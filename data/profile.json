@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T10:06:27.081Z",
+  "generatedAt": "2026-12-19T17:12:48.472Z",
   "profile": {
     "login": "aloktripathi1",
     "name": "Alok Tripathi",
     "followers": 19
   },
-  "repoCount": 19,
+  "repoCount": 16,
   "metrics": {
     "ownedStars": 40,
     "ownedForks": 3,
-    "commits": 1033,
+    "commits": 917,
     "pullRequests": 92,
     "issues": 49,
     "reviews": 1,
@@ -62,25 +62,19 @@
     {
       "name": "Python",
       "repos": 9,
-      "percentage": 50,
+      "percentage": 60,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
-      "repos": 6,
+      "repos": 5,
       "percentage": 33.3,
       "color": "#3178c6"
     },
     {
-      "name": "JavaScript",
-      "repos": 2,
-      "percentage": 11.1,
-      "color": "#f1e05a"
-    },
-    {
       "name": "Vue",
       "repos": 1,
-      "percentage": 5.6,
+      "percentage": 6.7,
       "color": "#41b883"
     }
   ],
