@@ -58,7 +58,8 @@ test('readme: replaces only the marked block and rejects missing markers', () =>
   assert.ok(out.endsWith('<!-- dashboard:end -->\nbottom'));
   assert.ok(!out.includes('old'));
   assert.ok(out.includes('<summary>Project links and statistics</summary>'));
-  assert.throws(() => renderReadme('no markers', data), /markers/);
+  assert.equal(renderReadme('no markers', data), 'no markers');
+  assert.throws(() => renderReadme('<!-- dashboard:start -->', data), /markers/);
 });
 
 test('model: featured order, language shares, history and trend', () => {

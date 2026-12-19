@@ -20,6 +20,7 @@ function contributionLines(groups) {
 export function renderReadme(markdown, data) {
   const before = markdown.indexOf(START);
   const after = markdown.indexOf(END);
+  if (before < 0 && after < 0) return markdown; // no markers: the README has no text block
   if (before < 0 || after < before || before !== markdown.lastIndexOf(START) || after !== markdown.lastIndexOf(END)) {
     throw new Error('Missing or duplicate README dashboard markers');
   }
