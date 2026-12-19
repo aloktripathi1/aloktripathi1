@@ -45,7 +45,9 @@ I have **40 stars** and 3 forks across 19 public repositories. These totals excl
 - **[Supermemory](https://github.com/supermemoryai/supermemory):**
   - [#1799](https://github.com/supermemoryai/supermemory/pull/1799) memory-search middleware now fails open instead of crashing chat completions on backend errors
 
-My public activity over 365 days included 1,485 commits, 98 pull requests, 49 issues and 0 reviews.
+My public activity over 365 days included 1,032 commits, 92 pull requests, 49 issues and 1 reviews.
+
+I have 19 followers on GitHub.
 
 [How the statistics are calculated](./STATS.md)
 
