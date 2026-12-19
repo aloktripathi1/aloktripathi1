@@ -1,0 +1,16 @@
+{
+  "name": "aloktripathi1-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generates the GitHub profile dashboard for aloktripathi1",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "render": "node scripts/render.mjs",
+    "test": "node --test",
+    "verify": "npm test && npm run render"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

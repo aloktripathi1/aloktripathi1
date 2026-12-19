@@ -1,0 +1,77 @@
+{
+  "username": "aloktripathi1",
+  "name": "Alok Tripathi",
+  "tagline": "I build AI systems and agentic workflows.",
+  "activityWindowDays": 365,
+  "topRepositories": 4,
+  "featured": [
+    "aushadhi-relay",
+    "hydrachron",
+    "GyanKosh",
+    "Veritas"
+  ],
+  "exclude": [
+    "aloktripathi1"
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://aloktripathi1.github.io"
+    },
+    {
+      "label": "Repositories",
+      "url": "https://github.com/aloktripathi1?tab=repositories"
+    }
+  ],
+  "contributionHighlights": [
+    {
+      "label": "mem0",
+      "repo": "mem0ai/mem0",
+      "pr": 5415,
+      "note": "added native embed_batch() support for Ollama"
+    },
+    {
+      "label": "mem0",
+      "repo": "mem0ai/mem0",
+      "pr": 5609,
+      "note": "added batch embedding across 5 providers"
+    },
+    {
+      "label": "Qdrant Client",
+      "repo": "qdrant/qdrant-client",
+      "pr": 1224,
+      "note": "fixed MatchText crashes on non-string payloads"
+    },
+    {
+      "label": "LlamaIndex",
+      "repo": "run-llama/llama_index",
+      "pr": 22169,
+      "note": "fixed async Qdrant shard_identifier=0 handling"
+    },
+    {
+      "label": "Supermemory",
+      "repo": "supermemoryai/supermemory",
+      "pr": 1799,
+      "credited": true,
+      "note": "memory-search middleware now fails open instead of crashing chat completions on backend errors"
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 513,
+      "note": "fixed KuzuStore(read_only=True) failing to open any database, and closed the store on a failed open"
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 532,
+      "note": "made the TypeScript Kuzu store raise a coded StoreError when it cannot open its database"
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 1653,
+      "note": "fixed quadratic-time check_citations on long runs of sentence stops and repeated abbreviations"
+    }
+  ]
+}

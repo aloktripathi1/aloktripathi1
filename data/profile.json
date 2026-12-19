@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T09:50:00.000Z",
+  "profile": {
+    "login": "aloktripathi1",
+    "name": "Alok Tripathi",
+    "followers": null
+  },
+  "repoCount": 19,
+  "metrics": {
+    "ownedStars": 40,
+    "ownedForks": 3,
+    "commits": 1485,
+    "pullRequests": 98,
+    "issues": 49,
+    "reviews": 0,
+    "windowDays": 365
+  },
+  "projects": [
+    {
+      "id": 1485341661,
+      "name": "aushadhi-relay",
+      "url": "https://github.com/aloktripathi1/aushadhi-relay",
+      "description": "agentic decision support system for medicine shortages in public healthcare: detect, investigate, propose, verify, and a human signs off.",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "id": 1495334758,
+      "name": "hydrachron",
+      "url": "https://github.com/aloktripathi1/hydrachron",
+      "description": "A temporal graph for KYC and due diligence, with proof for every answer. Built on HydraDB and SelfGraph.",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "id": 1317927554,
+      "name": "GyanKosh",
+      "url": "https://github.com/aloktripathi1/GyanKosh",
+      "description": "An orchestrated LLM pipeline that turns a teaching document (PDF, DOCX, PPTX or text) into a draft teaching package: lesson plans, activities, assessments and learning-gap analysis.",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "id": 1420670607,
+      "name": "Veritas",
+      "url": "https://github.com/aloktripathi1/Veritas",
+      "description": "A financial AI research agent that turns company documents into a one-page, source-cited stock brief.",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 3,
+      "forks": 0
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "repos": 9,
+      "percentage": 50,
+      "color": "#3572A5"
+    },
+    {
+      "name": "TypeScript",
+      "repos": 6,
+      "percentage": 33.3,
+      "color": "#3178c6"
+    },
+    {
+      "name": "JavaScript",
+      "repos": 2,
+      "percentage": 11.1,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "Vue",
+      "repos": 1,
+      "percentage": 5.6,
+      "color": "#41b883"
+    }
+  ],
+  "contributions": [
+    {
+      "label": "mem0",
+      "repo": "mem0ai/mem0",
+      "pr": 5415,
+      "note": "added native embed_batch() support for Ollama",
+      "title": null,
+      "url": "https://github.com/mem0ai/mem0/pull/5415",
+      "mergedAt": null
+    },
+    {
+      "label": "mem0",
+      "repo": "mem0ai/mem0",
+      "pr": 5609,
+      "note": "added batch embedding across 5 providers",
+      "title": null,
+      "url": "https://github.com/mem0ai/mem0/pull/5609",
+      "mergedAt": null
+    },
+    {
+      "label": "Qdrant Client",
+      "repo": "qdrant/qdrant-client",
+      "pr": 1224,
+      "note": "fixed MatchText crashes on non-string payloads",
+      "title": null,
+      "url": "https://github.com/qdrant/qdrant-client/pull/1224",
+      "mergedAt": null
+    },
+    {
+      "label": "LlamaIndex",
+      "repo": "run-llama/llama_index",
+      "pr": 22169,
+      "note": "fixed async Qdrant shard_identifier=0 handling",
+      "title": null,
+      "url": "https://github.com/run-llama/llama_index/pull/22169",
+      "mergedAt": null
+    },
+    {
+      "label": "Supermemory",
+      "repo": "supermemoryai/supermemory",
+      "pr": 1799,
+      "note": "memory-search middleware now fails open instead of crashing chat completions on backend errors",
+      "title": null,
+      "url": "https://github.com/supermemoryai/supermemory/pull/1799",
+      "mergedAt": null
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 513,
+      "note": "fixed KuzuStore(read_only=True) failing to open any database, and closed the store on a failed open",
+      "title": null,
+      "url": "https://github.com/hydra-db/selfgraph/pull/513",
+      "mergedAt": null
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 532,
+      "note": "made the TypeScript Kuzu store raise a coded StoreError when it cannot open its database",
+      "title": null,
+      "url": "https://github.com/hydra-db/selfgraph/pull/532",
+      "mergedAt": null
+    },
+    {
+      "label": "SelfGraph",
+      "repo": "hydra-db/selfgraph",
+      "pr": 1653,
+      "note": "fixed quadratic-time check_citations on long runs of sentence stops and repeated abbreviations",
+      "title": null,
+      "url": "https://github.com/hydra-db/selfgraph/pull/1653",
+      "mergedAt": null
+    }
+  ]
+}
